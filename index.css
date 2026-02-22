@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aqua;
+}
+.container{
+    background-color: rgba(0, 255, 187, 0.817);
+    padding: 20px;
+    height: 400px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+input{
+    margin: 20px 0;
+    width: 500px;
+    height: 30px;
+    border: 2px solid;
+    outline: none;
+    background-color: white ;
+    border-color: rgba(255,255,255,0.5);
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+.btn{
+    width: 500px;
+    height: 50px;
+    background-color: yellowgreen;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+}
+#text{
+    margin-top: 20px;
+}
+span{
+    text-align: left;
+}
